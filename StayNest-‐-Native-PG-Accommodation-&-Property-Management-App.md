@@ -1,4 +1,4 @@
-#Welcome to the StayNest wiki!
+# Welcome to the StayNest wiki!
 
 StayNest is a complete, native application for discovering and managing Paying Guest (PG) accommodations, built with **Kotlin**, **Jetpack Compose**, **Material 3**, **Navigation Compose**, and a maintainable **MVVM Architecture**.
 
